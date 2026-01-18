@@ -1,0 +1,23 @@
+package.json
+  0c0866973d8e6afa 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.34",
+  "base_commit_sha": "da3cff50d8f58102c8c52077cfde6855cbed8750",
+  "prompts": {
+    "0c0866973d8e6afa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "45cd2b61-4652-4a9e-a432-d6ae7d252cae",
+        "model": "claude-4.5-opus-high-thinking"
+      },
+      "human_author": "jdrly <jd@jandrly.cz>",
+      "messages": [],
+      "total_additions": 69,
+      "total_deletions": 0,
+      "accepted_lines": 69,
+      "overriden_lines": 0
+    }
+  }
+}
